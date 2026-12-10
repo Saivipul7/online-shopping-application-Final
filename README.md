@@ -7,11 +7,11 @@ the objective of this project is to develop am online shopping and browse the pr
 
 
 #major features
-user registration
-product reviews
-shopping carts
-order tracking
-secure payment gate way
+1.user registration
+2.product reviews
+3.shopping carts
+4.order tracking
+5.secure payment gate way
 
 #tech stacks used
 react,nodejs, mysql
