@@ -2,7 +2,7 @@
 ecommerce application- online shopping-application 
 a platform for online shopping
 
-#project objective
+# project objective
 
 the objective of this project is to develop am online shopping and browse the products
 
@@ -15,6 +15,6 @@ the objective of this project is to develop am online shopping and browse the pr
 4.order tracking
 5.secure payment gate way
 
-#tech stacks used
+# tech stacks used
 
 react,nodejs, mysql
